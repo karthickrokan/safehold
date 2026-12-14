@@ -1,0 +1,17 @@
+node_modules
+.next
+.env
+.env*.local
+*.log
+.vercel
+next-env.d.ts
+*.tsbuildinfo
+node_modules
+.next
+.env.local
+.cache
+.claude
+/.claude/
+
+# personal notes, not for the repo
+MORNING_REPORT.md
